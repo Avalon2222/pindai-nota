@@ -178,7 +178,7 @@ export function App({ initialLang, clock }: { initialLang: Lang | null; clock?: 
       <footer className="foot">
         <p>
           {t("footerConcept")}{" "}
-          <a href="https://adfa-stones.vercel.app" target="_blank" rel="noopener">
+          <a href="https://adfastones.com" target="_blank" rel="noopener">
             ADFA STONES
           </a>
           . {t("footerFiction")}
