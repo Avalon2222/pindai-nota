@@ -4,7 +4,7 @@
 
 Pindai adalah demo pembaca nota dan faktur supplier untuk UMKM. Foto nota (faktur PPN, struk kasir, sampai nota tulisan tangan), lalu AI membaca supplier, barang, harga, total, dan jatuh tempo. Hasilnya dicek ulang, masuk buku kas, dan tagihan yang belum lunas otomatis dijadwalkan pengingatnya lewat WhatsApp.
 
-**Demo:** https://pindai-nota.vercel.app (mode AI aktif, model vision Groq)
+**Demo:** https://pindai.adfastones.com (mode AI aktif, model vision Groq)
 
 Bisnisnya, **Dapur Lumbung Catering** (Sleman, Yogyakarta), adalah bisnis fiktif. Supplier, nota, dan angkanya juga fiktif. Pembacanya sungguhan: foto nota kamu sendiri juga bisa dicoba.
 
