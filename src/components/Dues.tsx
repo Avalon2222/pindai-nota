@@ -58,8 +58,13 @@ function Bill({ entry, today, highlight, onPaid }: { entry: Entry; today: string
             <button
               type="button"
               className="link-btn"
-              onClick={() => {
-                void navigator.clipboard?.writeText(entry.bank!.account.replace(/\s/g, ""));
+              onClick={async () => {
+                try {
+                  await navigator.clipboard.writeText(entry.bank!.account.replace(/\s/g, ""));
+                } catch {
+                  // Browser menolak akses clipboard: jangan tampilkan "Tersalin".
+                  return;
+                }
                 setCopied(true);
                 setTimeout(() => setCopied(false), 1600);
               }}
