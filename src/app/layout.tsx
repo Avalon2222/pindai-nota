@@ -4,6 +4,8 @@ import "./globals.css";
 const site = process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
 
 export const metadata: Metadata = {
+  // Demo untuk bisnis fiktif, jadi tidak perlu muncul di mesin pencari.
+  robots: { index: false, follow: false },
   metadataBase: new URL(site),
   title: "Pindai · Foto nota, pembukuan beres sendiri",
   description: "AI membaca nota & faktur supplier (termasuk tulisan tangan), memasukkannya ke buku kas, mengecek hitungan, dan mengingatkan jatuh tempo lewat WhatsApp. Demo konsep oleh ADFA STONES.",
