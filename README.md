@@ -96,4 +96,4 @@ Versi produksi biasanya menambahkan: database (Supabase/Postgres) supaya buku ka
 
 ## Lisensi
 
-MIT
+Hak cipta dilindungi, bukan open source. Lihat [LICENSE](LICENSE).
